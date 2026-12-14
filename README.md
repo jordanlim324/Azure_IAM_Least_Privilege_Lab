@@ -33,6 +33,7 @@ This project is designed to leverage free Azure resources to understand and prac
 - PowerShell
 - Markdown
 - Claude AI/LLM
+- OpenAI ChatGPT
 
 ## Lab Limitations
 - No production workloads were deployed.
