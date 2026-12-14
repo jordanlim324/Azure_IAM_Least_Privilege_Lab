@@ -76,7 +76,7 @@ Azure_IAM_Least_Privilege_Lab/
 | [01 - Users and Groups](./01.Users_and_Groups/README.md) | Personas, security groups, default configurations, and ownership/governance decisions for Shirabuki Corp | ✅ Complete |
 | [02 - RBAC Roles](./02.RBAC_Roles/README.md) | Custom least-privilege roles assigned to groups | ✅ Complete |
 | [03 - Access Verification](./03.Access_Verification/README.md) | Proof of role access enforcement | ✅ Complete |
-| [04 - Mini Audit GRC](./04.Mini_Audit_GRC/README.md) | Assessing the project through the lens of a Governance, Risk, and Compliance audit | 🔧 In Progress |
+| [04 - Mini Audit GRC](./04.Mini_Audit_GRC/README.md) | Assessing the project through the lens of a Governance, Risk, and Compliance audit | ✅ Complete |
 
 ## Architecture Overview
 ```mermaid
